@@ -1,0 +1,14 @@
+{
+  "segments": [
+    {"words": [
+      {"word": "Todo", "start": 0.1, "end": 0.36},
+      {"word": "empieza", "start": 0.37, "end": 0.72},
+      {"word": "aquí.", "start": 0.78, "end": 1.28}
+    ]},
+    {"words": [
+      {"word": "¡Vamos", "start": 1.8, "end": 2.19},
+      {"word": "a", "start": 2.2, "end": 2.31},
+      {"word": "editar!", "start": 2.32, "end": 2.81}
+    ]}
+  ]
+}
